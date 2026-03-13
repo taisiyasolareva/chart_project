@@ -1,0 +1,10 @@
+# Environment and secrets (defense in depth for repo root)
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Meta docs (cleanup/export artifacts)
+docs/EXPORT_TO_CLEAN_REPO.md
+docs/FINAL_INSPECTION_REPORT.md
+docs/SECURITY_AUDIT.md
